@@ -1,0 +1,14 @@
+[gd_scene load_steps=3 format=3 uid="uid://bxrols05jhc67"]
+
+[ext_resource type="Texture2D" uid="uid://bmqro4238f50n" path="res://Textures/Wybuch/Red Effect Bullet Impact Explosion 32x32.png" id="1_b6wpj"]
+[ext_resource type="Script" path="res://explosion.gd" id="2_jvepc"]
+
+[node name="Explosion" type="Sprite2D"]
+position = Vector2(16, 16)
+texture = ExtResource("1_b6wpj")
+hframes = 20
+vframes = 16
+frame = 26
+script = ExtResource("2_jvepc")
+animFrames = [27, 28, 29, 30]
+animTime = 1.0

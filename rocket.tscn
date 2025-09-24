@@ -1,0 +1,9 @@
+[gd_scene load_steps=2 format=3 uid="uid://06xu7ybwva4m"]
+
+[ext_resource type="Texture2D" uid="uid://boojbjcpr27pm" path="res://Textures/Main Ship - Weapons - Rockets.png" id="1_d0lm8"]
+
+[node name="Rocket" type="Sprite2D"]
+position = Vector2(24, 24)
+rotation = 1.5708
+texture = ExtResource("1_d0lm8")
+hframes = 17
